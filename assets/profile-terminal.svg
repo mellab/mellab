@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="274" viewBox="0 0 760 274" role="img" aria-labelledby="title description">
+  <title id="title">mellab terminal — AWS and Terraform</title>
+  <desc id="description">A pixel fox sits beside a terminal boot sequence. A segmented progress bar fills and the terminal reads profile online.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1">
+      <stop stop-color="#100f1b"/>
+      <stop offset="1" stop-color="#1e1530"/>
+    </linearGradient>
+    <radialGradient id="fox-glow">
+      <stop stop-color="#a35c23" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#a35c23" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar">
+      <stop stop-color="#ff9e45"/>
+      <stop offset="1" stop-color="#b99aff"/>
+    </linearGradient>
+    <pattern id="segments" width="26" height="12" patternUnits="userSpaceOnUse">
+      <rect width="21" height="12" rx="2" fill="white"/>
+    </pattern>
+    <mask id="progress-track" x="0" y="0" width="312" height="12" maskUnits="userSpaceOnUse">
+      <rect width="312" height="12" fill="url(#segments)"/>
+    </mask>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .progress-fill {
+        transform-box: fill-box;
+        transform-origin: left center;
+        animation: boot 1.2s steps(12, end) both;
+      }
+      .online-status { animation: online 1.2s step-end both; }
+    }
+    @keyframes boot { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    @keyframes online { from { opacity: .45; } to { opacity: 1; } }
+  </style>
+
+  <rect x="1" y="1" width="758" height="272" rx="17" fill="url(#panel)" stroke="#5c486c" stroke-width="2"/>
+  <path d="M2 43H758" stroke="#5c486c"/>
+  <circle cx="24" cy="22" r="4" fill="#ff9e45"/>
+  <circle cx="40" cy="22" r="4" fill="#b99aff"/>
+  <circle cx="56" cy="22" r="4" fill="#6b5b7e"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="75" y="27" fill="#d6c7e5" font-size="14">mellab@colombia:~</text>
+    <text x="726" y="27" text-anchor="end" fill="#b6a6cb" font-size="12" letter-spacing="2">PROFILE / CLI</text>
+
+    <text x="34" y="83" fill="#e9dcf6" font-size="16"><tspan fill="#b99aff">$</tspan> boot profile</text>
+    <text x="32" y="143" font-size="51" font-weight="700" xml:space="preserve"><tspan fill="#ffad5c">AWS</tspan><tspan fill="#e9dcf6"> + </tspan><tspan fill="#c3a5ff">Terraform</tspan></text>
+    <text x="34" y="174" fill="#d6c7e5" font-size="16">Infrastructure as code · CI/CD · GitOps</text>
+
+    <g transform="translate(34 224)" mask="url(#progress-track)">
+      <rect width="312" height="12" fill="#413552"/>
+      <rect class="progress-fill" width="312" height="12" fill="url(#bar)"/>
+    </g>
+    <g class="online-status" fill="#8ff0b0">
+      <circle cx="363" cy="230" r="4"/>
+      <text x="375" y="235" font-size="14" font-weight="700" letter-spacing="1">PROFILE ONLINE</text>
+    </g>
+  </g>
+
+  <g aria-hidden="true">
+    <circle cx="625" cy="157" r="101" fill="url(#fox-glow)"/>
+    <circle cx="625" cy="157" r="87" fill="none" stroke="#674f66" stroke-dasharray="2 6"/>
+    <path d="M520 157h12m186 0h12M625 62v12m0 166v12" stroke="#b99aff" stroke-opacity=".65"/>
+    <g transform="translate(560 90) scale(10)" shape-rendering="crispEdges">
+      <path fill="#f8823a" d="M0 0h1v1h1v1h1v1h1v1h5V3h1V2h1V1h1V0h1v8h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4v-1H3v-1H2V9H1V8H0z"/>
+      <path fill="#ffad5c" d="M0 4h1v1h3v1h5V5h3V4h1v3h-2v1H2V7H0z"/>
+      <path fill="#573042" d="M1 2h1v1h1v1H1zm10 0h1v2h-2V3h1z"/>
+      <path fill="#fff0d8" d="M0 7h2v1h2v1h2v1h1V9h2V8h2V7h2v1h-1v1h-1v1h-1v1H9v1H8v1H5v-1H4v-1H3v-1H2V9H1V8H0z"/>
+      <path fill="#281827" d="M3 7h2v1H3zm5 0h2v1H8zm-3 3h3v1H7v1H6v-1H5z"/>
+    </g>
+  </g>
+</svg>

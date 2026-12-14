@@ -1,8 +1,8 @@
 # Hi, I’m Alejandro 🦊
 
-I’m a software engineer and community organizer from Colombia 🇨🇴. I build and automate **AWS infrastructure with Terraform**, with a focus on repeatable deployments using GitLab CI/CD and GitOps.
+![Terminal banner with a pixel fox and a segmented progress bar reading “Profile online.”](assets/profile-terminal.svg)
 
-[![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)](https://aws.amazon.com/) [![Terraform](https://img.shields.io/badge/Terraform-623CE4?style=flat-square&logo=terraform&logoColor=white)](https://developer.hashicorp.com/terraform)
+I’m a software engineer and community organizer from Colombia 🇨🇴. I build and automate **AWS infrastructure with Terraform**, with a focus on repeatable deployments using GitLab CI/CD and GitOps.
 
 **AI coding tools** · [OpenCode](https://opencode.ai/) · [Codex](https://openai.com/codex/) · [Claude Code](https://code.claude.com/docs/en/overview)
 
